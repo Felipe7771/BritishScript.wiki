@@ -22,29 +22,27 @@
 ##### Summary:
 | GB Keyword | Equivalent in Traditional Languages | Description |
 |------------|-------------------------------------|-------------|
-| `slave`    | `let` / `var` / `const`             | Declares a variable |
-| `do`       | `=`                                 | Assign a value |
+| `work`    | `print()` / `console.log()`            | Show message |
+| `with`       | `+`                                 | Concatenation |
 
-## 1. **`'trade'`**
- No empire can sustain itself on its own; labor is always needed to operate materials, store resources, trade, etc. From this, the nomenclature of the person responsible for storing such resources was defined, **'slave'**, and this is the method for simple data storage:
- Texts;
- Numbers:
- Boolean.
+## 2. **`'trade'`**
+ Empire + slaves + labor - consumer market = failure
 
- However, the empire also needs to order these slaves so that they store what we want correctly, using the **'do'** method, similar to '='.
+ We need the consumer market to taste our products and return us MONEY, i.e.: Empire + trade = wealth
+
+ So let's open up the markets to consumers, in other words, let's ask the user to inform us and send us their data with the input process, called **'trade'**.
 
 ##### Structure of the method:
-> **slave** var_name **do** value
+> **trade** "question"
 
 ##### Examples:
-> **slave** name **do** "Elisabeth"
+> **trade** "Tell me your name:"
 
-> **slave** age **do** 98
+> **trade** "Tell me your wealth:"
 
-> **slave** alive **do** false
+> **slave** people **do** trade "Are you a rich European? (Y/N):"
 
 ##### Summary:
 | GB Keyword | Equivalent in Traditional Languages | Description |
 |------------|-------------------------------------|-------------|
-| `slave`    | `let` / `var` / `const`             | Declares a variable |
-| `do`       | `=`                                 | Assign a value |
+| `trade`    | `input()`                           | Input method |
