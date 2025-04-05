@@ -22,7 +22,7 @@
 ##### Summary:
 | GB Keyword | Equivalent in Traditional Languages | Description |
 |------------|-------------------------------------|-------------|
-| `work`    | `print()` / `console.log()`            | Show message |
+| `work`    | `print()` / `Output`            | Show message |
 | `with`       | `+`                                 | Concatenation |
 
 ## 2. **`'trade'`**
