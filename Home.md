@@ -1,1 +1,2 @@
-Welcome to the BritishScript wiki!
+**Welcome to the _BritishScript wiki!_ _(GB)_**
+
