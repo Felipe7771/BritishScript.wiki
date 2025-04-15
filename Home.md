@@ -6,9 +6,9 @@ _`Enjoy our empire at will`_
 ***
 1. ## **BASICS**
 * _Variables Estruture_
+* _Lists_
 * _Screen Interactions_
 * _Treatment Methods_
-* _Lists_
 * _Conditions_
 * _Loops_
 * _Functions_
