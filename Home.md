@@ -9,7 +9,7 @@ _`Enjoy our empire at will`_
 * _Lists_
 * _Screen Interactions_
 * _Treatment Methods_
-* _Operations_
+* _Operators_
 * _Conditions_
 * _Loops_
 * _Functions_
